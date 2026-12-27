@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>হৃদয়ের প্রশান্তি | কুরআন তিলাওয়াত, বাংলা অনুবাদ ও ইসলামিক গল্প</title>
+  <meta
+    name="description"
+    content="হৃদয়ের প্রশান্তি (@হৃদয়েরপ্রশান্তি-0.5) — পবিত্র কুরআন তিলাওয়াত, সহজ বাংলা অনুবাদ, ছোট সূরার অর্থ এবং হৃদয়স্পর্শী ইসলামিক গল্পের একটি শান্তিপূর্ণ প্ল্যাটফর্ম।"
+  />
+  <meta property="og:title" content="হৃদয়ের প্রশান্তি | কুরআন তিলাওয়াত ও বাংলা অনুবাদ" />
+  <meta
+    property="og:description"
+    content="ব্যস্ত ও অস্থির এই জীবনে একটুখানি মানসিক প্রশান্তি ও আল্লাহর সান্নিধ্য খুঁজে পেতে আমাদের এই ক্ষুদ্র প্রচেষ্টা।"
+  />
+  <meta property="og:image" content="./assets/og-banner.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#19142f" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">মূল অংশে যান</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brand-logo" aria-label="হৃদয়ের প্রশান্তি হোম">
+        <svg class="brand-mark" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <path
+            d="M17.8 4.4A10 10 0 1 0 23.6 17.8 8.2 8.2 0 1 1 17.8 4.4Z"
+            fill="currentColor"
+          />
+          <circle cx="19.5" cy="8.5" r="1.4" fill="currentColor" />
+        </svg>
+        <span class="brand-text">হৃদয়ের প্রশান্তি</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="প্রধান নেভিগেশন">
+        <a href="#surah-reader">সূরা পাঠ</a>
+        <a href="#schedule">সময়সূচি</a>
+        <a href="#library">ভিডিও ও প্লেলিস্ট</a>
+        <a href="#about">আমাদের সম্পর্কে</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          class="btn btn-gold btn-sm"
+          id="header-subscribe-btn"
+          href="https://www.youtube.com/@%E0%A6%B9%E0%A7%83%E0%A6%A6%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF-0.5?sub_confirmation=1"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          সাবস্ক্রাইব করুন
+        </a>
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="মেনু খুলুন"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="মোবাইল নেভিগেশন" hidden>
+      <a href="#surah-reader">সূরা পাঠ</a>
+      <a href="#schedule">সময়সূচি</a>
+      <a href="#library">ভিডিও ও প্লেলিস্ট</a>
+      <a href="#about">আমাদের সম্পর্কে</a>
+      <a
+        class="btn btn-gold"
+        href="https://www.youtube.com/@%E0%A6%B9%E0%A7%83%E0%A6%A6%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF-0.5?sub_confirmation=1"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        YouTube-এ সাবস্ক্রাইব করুন
+      </a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img src="./assets/hero-bg.jpg" alt="" class="hero-bg" />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <p class="hero-bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+        <h1 class="hero-title" id="hero-title">হৃদয়ের প্রশান্তি</h1>
+        <p class="hero-subtitle">
+          পবিত্র কুরআনের শান্তিময় তিলাওয়াত, সহজ বাংলা অনুবাদ ও হৃদয়স্পর্শী ইসলামিক গল্প —
+          আল্লাহর কালাম শুনি, অর্থ বুঝি এবং হৃদয়কে প্রশান্ত রাখি।
+        </p>
+
+        <div class="hero-cta">
+          <a
+            class="btn btn-gold"
+            id="hero-youtube-btn"
+            href="https://www.youtube.com/@%E0%A6%B9%E0%A7%83%E0%A6%A6%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF-0.5"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/>
+            </svg>
+            YouTube চ্যানেলে যান
+          </a>
+          <a class="btn btn-outline-light" id="hero-read-btn" href="#surah-reader">
+            সূরা ও অনুবাদ পড়ুন
+          </a>
+        </div>
+
+        <dl class="hero-stats" aria-label="চ্যানেলের বর্তমান পরিসংখ্যান">
+          <div class="stat-item">
+            <dt>সাবস্ক্রাইবার</dt>
+            <dd>৩৩+</dd>
+          </div>
+          <div class="stat-item">
+            <dt>মোট ভিডিও ও Shorts</dt>
+            <dd>২৭টি</dd>
+          </div>
+          <div class="stat-item">
+            <dt>মোট ভিউ</dt>
+            <dd>৫,৬০৯+</dd>
+          </div>
+          <div class="stat-item">
+            <dt>হ্যান্ডেল</dt>
+            <dd class="handle-text">@হৃদয়েরপ্রশান্তি-0.5</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Interactive Surah Reader -->
+    <section class="section reader-section" id="surah-reader" aria-labelledby="reader-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">কুরআন পাঠ</p>
+          <h2 id="reader-heading">সহজ বাংলা অনুবাদসহ সূরা পড়ুন</h2>
+          <p class="section-lead">
+            আমাদের সাম্প্রতিক ও আসন্ন Shorts সিরিজের সূরাগুলো এখানে আরবি ও স্পষ্ট বাংলা অর্থে একসাথে পড়তে পারবেন।
+          </p>
+        </div>
+
+        <div class="reader-controls">
+          <div class="surah-tabs" role="tablist" aria-label="সূরা নির্বাচন করুন" id="surah-tabs"></div>
+
+          <div class="reader-tools">
+            <div class="font-size-group" role="group" aria-label="লেখার আকার">
+              <button type="button" class="tool-btn" id="font-sm" data-size="sm">অ-</button>
+              <button type="button" class="tool-btn is-active" id="font-md" data-size="md">অ</button>
+              <button type="button" class="tool-btn" id="font-lg" data-size="lg">অ+</button>
+            </div>
+            <button type="button" class="tool-btn copy-btn" id="copy-surah-btn">
+              সম্পূর্ণ সূরা কপি করুন
+            </button>
+          </div>
+        </div>
+
+        <article class="mushaf-panel" id="mushaf-panel" aria-live="polite"></article>
+      </div>
+    </section>
+
+    <!-- Release Schedule -->
+    <section class="section schedule-section" id="schedule" aria-labelledby="schedule-heading">
+      <div class="container">
+        <div class="schedule-head-row">
+          <div class="section-head section-head-left">
+            <p class="section-eyebrow">প্রকাশের সময়সূচি</p>
+            <h2 id="schedule-heading">আসন্ন সূরা Shorts শিডিউল</h2>
+            <p class="section-lead">
+              আপনার সুবিধামতো সিঙ্গাপুর (SGT) বা বাংলাদেশ (BST) সময় বেছে নিয়ে প্রকাশের সময় দেখে নিন।
+            </p>
+          </div>
+
+          <div class="tz-switch" role="group" aria-label="সময় অঞ্চল নির্বাচন">
+            <button type="button" class="tz-btn is-active" id="tz-sgt" data-tz="sgt">সিঙ্গাপুর (SGT)</button>
+            <button type="button" class="tz-btn" id="tz-bst" data-tz="bst">বাংলাদেশ (BST)</button>
+          </div>
+        </div>
+
+        <div class="schedule-list" id="schedule-list"></div>
+      </div>
+    </section>
+
+    <!-- Video Library & Covers -->
+    <section class="section library-section" id="library" aria-labelledby="library-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">জনপ্রিয় তিলাওয়াত</p>
+          <h2 id="library-heading">চ্যানেলের সেরা ভিডিও ও Shorts</h2>
+          <p class="section-lead">
+            বিভাগ অনুযায়ী বেছে নিয়ে সরাসরি YouTube-এ শুনুন।
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="ভিডিও ফিল্টার">
+          <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true" id="filter-all">সব</button>
+          <button type="button" class="filter-btn" data-filter="short" role="tab" aria-selected="false" id="filter-short">কুরআন Shorts</button>
+          <button type="button" class="filter-btn" data-filter="video" role="tab" aria-selected="false" id="filter-video">পূর্ণাঙ্গ ভিডিও</button>
+          <button type="button" class="filter-btn" data-filter="story" role="tab" aria-selected="false" id="filter-story">গল্প ও দোয়া</button>
+        </div>
+
+        <div class="video-grid" id="video-grid"></div>
+
+        <div class="section-cta">
+          <a
+            class="btn btn-dark"
+            id="all-videos-btn"
+            href="https://www.youtube.com/@%E0%A6%B9%E0%A7%83%E0%A6%A6%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF-0.5/shorts"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            সব Shorts ও ভিডিও YouTube-এ দেখুন
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Mission -->
+    <section class="section about-section" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <p class="section-eyebrow">আমাদের সম্পর্কে</p>
+          <h2 id="about-heading">ব্যস্ত জীবনে একটুখানি আত্মিক প্রশান্তি</h2>
+          <p>
+            আসসালামু আলাইকুম ওয়া রাহমাতুল্লাহ! <strong>হৃদয়ের প্রশান্তি</strong> হলো পবিত্র কুরআনের
+            শান্তিময় তিলাওয়াত, সহজ বাংলা অনুবাদ এবং অনুপ্রেরণাদায়ক ইসলামিক ঘটনার একটি বিনয়ী
+            আয়োজন।
+          </p>
+          <p>
+            আমাদের লক্ষ্য খুব সহজ—প্রতিদিন অন্তত একটি সূরা বা কয়েকটি আয়াতের অর্থ বুঝে শোনা,
+            যাতে অন্তরে আল্লাহর স্মরণ জীবন্ত থাকে এবং জীবনের কঠিন সময়েও আশা ও ধৈর্য অটুট থাকে।
+          </p>
+
+          <ul class="pillar-list">
+            <li>
+              <span class="pillar-title">কুরআন তিলাওয়াত ও বাংলা অনুবাদ</span>
+              <span class="pillar-desc">ছোট ও বড় সূরার অর্থসহ নিয়মিত Shorts ও পূর্ণাঙ্গ ভিডিও।</span>
+            </li>
+            <li>
+              <span class="pillar-title">নবী-রাসূল ও সাহাবিদের ঘটনা</span>
+              <span class="pillar-desc">জীবন বদলে দেওয়া শিক্ষামূলক ও হৃদয়স্পর্শী ইসলামিক কাহিনি।</span>
+            </li>
+            <li>
+              <span class="pillar-title">মা-বাবা, দোয়া ও জীবনকথা</span>
+              <span class="pillar-desc">দৈনন্দিন জীবনে কাজে লাগার মতো প্রশান্তিময় ইসলামিক রিমাইন্ডার।</span>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="about-banner-card" aria-label="চ্যানেল পরিচিতি">
+          <img
+            src="./assets/og-banner.jpg"
+            alt="হৃদয়ের প্রশান্তি YouTube চ্যানেল ব্যানার"
+            class="about-banner-img"
+          />
+          <div class="about-banner-body">
+            <p class="about-ayah" lang="ar" dir="rtl">أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ</p>
+            <p class="about-ayah-bn">“জেনে রাখো, আল্লাহর স্মরণেই অন্তরসমূহ প্রশান্ত হয়।” — সূরা আর-রা‘দ (১৩:২৮)</p>
+            <div class="about-actions">
+              <a
+                class="btn btn-gold"
+                id="about-subscribe-btn"
+                href="https://www.youtube.com/@%E0%A6%B9%E0%A7%83%E0%A6%A6%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF-0.5?sub_confirmation=1"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                পাশে থাকুন — সাবস্ক্রাইব করুন
+              </a>
+              <button type="button" class="btn btn-outline-dark" id="share-channel-btn">
+                চ্যানেলের লিংক কপি করুন
+              </button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-title">হৃদয়ের প্রশান্তি</p>
+        <p class="footer-handle">@হৃদয়েরপ্রশান্তি-0.5 • জাযাকাল্লাহু খাইরান</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="ফুটার লিংক">
+        <a href="#top">হোম</a>
+        <a href="#surah-reader">সূরা পাঠ</a>
+        <a href="#schedule">সময়সূচি</a>
+        <a
+          href="https://www.youtube.com/@%E0%A6%B9%E0%A7%83%E0%A6%A6%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF-0.5"
+          target="_blank"
+          rel="noopener noreferrer"
+        >YouTube</a>
+        <a
+          href="https://www.youtube.com/@%E0%A6%B9%E0%A7%83%E0%A6%A6%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B0%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF-0.5/posts"
+          target="_blank"
+          rel="noopener noreferrer"
+        >কমিউনিটি</a>
+      </nav>
+
+      <p class="footer-copy">© ২০২৬ হৃদয়ের প্রশান্তি। সর্বস্বত্ব সংরক্ষিত।</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
